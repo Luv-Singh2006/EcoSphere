@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Changing Earth – Climate Change Awareness</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    background-color: #0a1a2f;
+    overflow-x: hidden;
+  }
+  header {
+    height: 100vh;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.8)),
+      url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+  }
+  header h1 {
+    font-size: 3.5em;
+    letter-spacing: 2px;
+    animation: fadeInDown 2s ease;
+  }
+  header p {
+    margin-top: 20px;
+    font-size: 1.2em;
+    max-width: 700px;
+    animation: fadeInUp 2s ease;
+  }
+  section {
+    padding: 80px 10%;
+    text-align: center;
+  }
+  section h2 {
+    font-size: 2.5em;
+    color: #00e0ff;
+    margin-bottom: 20px;
+  }
+  section p {
+    font-size: 1.1em;
+    line-height: 1.7em;
+    margin-bottom: 20px;
+  }
+  .facts {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 40px;
+  }
+  .fact {
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    padding: 25px;
+    width: 250px;
+    margin: 10px;
+    transition: 0.4s;
+  }
+  .fact:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.15);
+  }
+  .fact h3 {
+    color: #00e0ff;
+    margin-bottom: 10px;
+  }
+  footer {
+    background: #02101f;
+    padding: 40px 10%;
+    text-align: center;
+    font-size: 0.9em;
+  }
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .scroll-animate {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 1s ease;
+  }
+  .scroll-animate.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Pledge Section */
+  .pledge {
+    background: linear-gradient(180deg, #05213c, #0a1a2f);
+    padding: 100px 10%;
+    text-align: center;
+  }
+  .pledge h2 {
+    color: #00ffcc;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+  }
+  .pledge p {
+    font-size: 1.1em;
+    color: #ccefff;
+    max-width: 700px;
+    margin: 0 auto 30px;
+  }
+  .pledge input {
+    padding: 12px 18px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    margin-right: 10px;
+    width: 250px;
+  }
+  .pledge button {
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    background: #00e0ff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .pledge button:hover {
+    background: #00ffcc;
+    transform: scale(1.05);
+  }
+  .thankyou {
+    margin-top: 25px;
+    font-size: 1.3em;
+    color: #00ffcc;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.6s ease;
+  }
+  .thankyou.show {
+    opacity: 1;
+    transform: scale(1);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Our Changing Earth</h1>
+  <p>Discover how climate change is reshaping our planet and learn what we can do to protect our home for future generations.</p>
+</header>
+
+<section class="scroll-animate">
+  <h2>🌍 The Reality of Climate Change</h2>
+  <p>Climate change refers to long-term alterations in temperature, precipitation, and weather patterns across the globe. The primary cause is the buildup of greenhouse gases like carbon dioxide and methane, mainly from burning fossil fuels, deforestation, and industrial activities.</p>
+  <p>Scientists have recorded that global average temperatures have increased by approximately 1.2°C since the pre-industrial era. This seemingly small rise has already led to melting glaciers, rising sea levels, and severe weather events across continents.</p>
+</section>
+
+<section class="scroll-animate">
+  <h2>🔥 Causes of Global Warming</h2>
+  <p>Human activity is the leading cause of global warming. Burning coal, oil, and natural gas releases billions of tons of CO₂ into the atmosphere each year. Forests, which naturally absorb CO₂, are being cleared for agriculture and urban development, worsening the problem.</p>
+  <div class="facts">
+    <div class="fact">
+      <h3>Fossil Fuels</h3>
+      <p>Responsible for more than 70% of global greenhouse gas emissions.</p>
+    </div>
+    <div class="fact">
+      <h3>Deforestation</h3>
+      <p>Every minute, forest areas equivalent to 27 football fields are lost.</p>
+    </div>
+    <div class="fact">
+      <h3>Industrialization</h3>
+      <p>Factories emit harmful gases and contribute to smog and acid rain.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scroll-animate">
+  <h2>🌊 Effects Around the World</h2>
+  <p>Climate change impacts are not evenly distributed. Low-lying islands and coastal cities are facing flooding due to rising sea levels, while polar regions are warming nearly twice as fast as the rest of the planet.</p>
+  <p>Extreme weather patterns—such as prolonged droughts, stronger hurricanes, and unpredictable rainfall—are becoming the new normal. This threatens food security, biodiversity, and even human health worldwide.</p>
+</section>
+
+<section class="scroll-animate">
+  <h2>🌿 What We Can Do</h2>
+  <p>While the challenge is vast, solutions exist. By transitioning to renewable energy, reducing waste, and protecting forests, we can slow down the effects of climate change. Every action counts, whether it's using public transport, planting a tree, or conserving electricity at home.</p>
+  <p>Communities, governments, and industries must work together to adopt sustainable practices and embrace innovations like electric vehicles, solar power, and eco-friendly materials.</p>
+  <div class="facts">
+    <div class="fact">
+      <h3>Renewable Energy</h3>
+      <p>Switch to solar, wind, and hydro energy instead of fossil fuels.</p>
+    </div>
+    <div class="fact">
+      <h3>Reforestation</h3>
+      <p>Planting trees can absorb millions of tons of CO₂ each year.</p>
+    </div>
+    <div class="fact">
+      <h3>Individual Action</h3>
+      <p>Small lifestyle changes add up — every choice makes a difference.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scroll-animate">
+  <h2>💡 The Future We Build</h2>
+  <p>If we act now, we can create a sustainable future. Imagine cleaner cities, thriving wildlife, renewable energy powering our homes, and oceans free from plastic waste. Our generation has the power to make it happen — by turning awareness into action.</p>
+  <p>Together, we can make Earth not just survive, but flourish again.</p>
+</section>
+
+<!-- 🌍 Climate Pledge Section -->
+<section class="pledge scroll-animate">
+  <h2>✋ Take the Climate Pledge</h2>
+  <p>Make your commitment to protect our planet. Enter your name below and take the pledge to live sustainably and spread environmental awareness!</p>
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <button onclick="submitPledge()">Take Pledge</button>
+  <div class="thankyou" id="thankyouMsg"></div>
+</section>
+
+<footer>
+  <p>© 2025 Our Changing Earth | Designed to Inspire Environmental Action 🌏</p>
+</footer>
+
+<script>
+  // Scroll animation
+  const elements = document.querySelectorAll('.scroll-animate');
+  window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight * 0.8;
+    elements.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < trigger) el.classList.add('show');
+    });
+  });
+
+  // Pledge feature
+  function submitPledge() {
+    const name = document.getElementById('nameInput').value.trim();
+    const thankyou = document.getElementById('thankyouMsg');
+    if (name === "") {
+      thankyou.textContent = "Please enter your name to take the pledge 🌱";
+      thankyou.style.color = "#ff9999";
+      thankyou.classList.add('show');
+    } else {
+      thankyou.textContent = `Thank you, ${name}! 💚 You’ve taken the pledge to protect our planet!`;
+      thankyou.style.color = "#00ffcc";
+      thankyou.classList.add('show');
+      document.getElementById('nameInput').value = "";
+    }
+  }
+</script>
+
+</body>
+</html>
